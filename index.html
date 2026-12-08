@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tayyaba Rehmat | Full-Stack &amp; AI Developer</title>
+<meta name="description" content="Full-Stack & AI Developer | BS Computer Science @ UCP Lahore. Projects in MERN, machine learning and computer vision.">
+<meta name="author" content="Tayyaba Rehmat">
+<meta name="theme-color" content="#0a0c10">
+
+<!-- Link preview for LinkedIn, WhatsApp, Facebook (Open Graph) -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tayyaba-hub-code.github.io/My_Portfolio/">
+<meta property="og:title" content="Tayyaba Rehmat | Full-Stack &amp; AI Developer">
+<meta property="og:description" content="Full-Stack & AI Developer | BS Computer Science @ UCP Lahore. Projects in MERN, machine learning and computer vision.">
+<meta property="og:image" content="https://tayyaba-hub-code.github.io/My_Portfolio/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+
+<!-- Twitter / X card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Tayyaba Rehmat | Full-Stack &amp; AI Developer">
+<meta name="twitter:description" content="Full-Stack & AI Developer | BS Computer Science @ UCP Lahore. Projects in MERN, machine learning and computer vision.">
+<meta name="twitter:image" content="https://tayyaba-hub-code.github.io/My_Portfolio/preview.png">
+
+<!-- Apply saved theme before paint (no flash) -->
+<script>
+  try { var t = localStorage.getItem('tr-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+<div class="noise" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Tayyaba Rehmat, home"><span class="brand-mark">T</span><span class="brand-name">tayyaba<i>.dev</i></span></a>
+    <nav class="links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="tools">
+      <button class="kbd-btn" id="open-palette" type="button" aria-label="Open command menu"><span>Search</span><kbd>Ctrl K</kbd></button>
+      <button class="toggle" id="mode-toggle" type="button" aria-label="Switch light or dark theme"><span id="mode-ic" aria-hidden="true">☾</span><span id="mode-text">Dark</span></button>
+    </div>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main id="top">
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="status"><span class="pulse"></span>Open to internships &amp; graduate roles</span>
+        <h1 class="name" aria-label="Tayyaba Rehmat">
+          <span class="line"><span class="word">Tayyaba</span></span>
+          <span class="line"><span class="word outline">Rehmat</span></span>
+        </h1>
+        <p class="role" aria-live="polite"><span class="prompt">&gt;</span> <span id="typed">Full-Stack Developer</span><span class="caret" aria-hidden="true"></span></p>
+        <p class="lede">Computer Science student at the University of Central Punjab, Lahore. I build full-stack web and mobile apps, and teach machines to see: pose estimation, deep learning and generative AI in real products.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">See my work <span aria-hidden="true">→</span></a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+          <a class="btn ghost" href="https://github.com/Tayyaba-hub-code" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+
+      <figure class="lab" aria-label="Animated pose analysis of a cricket batting shot, from my final year project">
+        <div class="lab-bar">
+          <span class="rec"><i></i>LIVE</span>
+          <span class="lab-title">virtual_coach / pose_analysis</span>
+          <span class="lab-phase" id="phase">STANCE</span>
+        </div>
+        <div class="lab-stage">
+          <canvas id="pose" width="600" height="520"></canvas>
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        </div>
+        <div class="lab-read">
+          <div><small>Elbow</small><b id="r-elbow">0°</b></div>
+          <div><small>Front knee</small><b id="r-knee">0°</b></div>
+          <div><small>Spine lean</small><b id="r-lean">0°</b></div>
+          <div class="lab-prog"><small>Shot</small><span class="bar"><i id="r-prog"></i></span></div>
+        </div>
+        <figcaption>My final year project, running live: joint angles measured on every frame.</figcaption>
+      </figure>
+    </div>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>React</span><span>Node.js</span><span>MongoDB</span><span>Express</span><span>Python</span><span>TensorFlow</span><span>Keras</span><span>Scikit-Learn</span><span>YOLOv8</span><span>MediaPipe</span><span>FastAPI</span><span>Flask</span><span>PostgreSQL</span><span>React Native</span><span>Gemini API</span>
+        <span>React</span><span>Node.js</span><span>MongoDB</span><span>Express</span><span>Python</span><span>TensorFlow</span><span>Keras</span><span>Scikit-Learn</span><span>YOLOv8</span><span>MediaPipe</span><span>FastAPI</span><span>Flask</span><span>PostgreSQL</span><span>React Native</span><span>Gemini API</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="sec" id="about">
+    <div class="wrap">
+      <header class="sec-head reveal"><span class="num">01</span><h2>About</h2></header>
+      <div class="about">
+        <div class="about-text reveal">
+          <p class="big">I like building <em>complete</em> products: the database, the API, the interface, and the intelligence in the middle.</p>
+          <p>I'm a final-year Computer Science student. My work combines full-stack development with AI: a study platform powered by the Gemini API, a disease prediction system built with Scikit-Learn, and an AI cricket coach I'm building now as my final year project.</p>
+          <p>Outside coursework, I serve as Head of Executive at my university's Welfare Society, where I lead the executive team and coordinate the society's activities.</p>
+        </div>
+        <div class="stats">
+          <div class="stat reveal"><b data-count="3.37" data-dec="2">3.37</b><span>CGPA, BS Computer Science</span></div>
+          <div class="stat reveal"><b data-count="6" data-suffix="+">6+</b><span>Projects built end to end</span></div>
+          <div class="stat reveal"><b>7th</b><span>Semester at UCP Lahore</span></div>
+          <div class="stat reveal"><b>NAVTTAC</b><span>Full-Stack JavaScript certified</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="sec" id="projects">
+    <div class="wrap">
+      <header class="sec-head reveal"><span class="num">02</span><h2>Projects</h2></header>
+
+      <!-- Featured: Virtual Coach -->
+      <article class="feature reveal" id="building">
+        <div class="feature-main">
+          <span class="badge wip"><span class="pulse"></span>In progress · Final year project</span>
+          <h3>Virtual Coach</h3>
+          <p class="sub">AI cricket posture analysis</p>
+          <p>A mobile app that analyses a player's batting technique from a short video. It detects the stance, impact and follow-through frames, measures joint angles with pose estimation, and compares them against reference ranges to give clear feedback on every shot.</p>
+          <div class="tags"><span>React Native</span><span>FastAPI</span><span>YOLOv8</span><span>MediaPipe</span><span>LSTM</span><span>Python</span></div>
+        </div>
+        <ol class="pipe" aria-label="Build pipeline and progress">
+          <li class="done"><span class="node"></span><div><b>Dataset &amp; joint-angle labelling</b><small>Skeleton extraction with YOLOv8</small></div><em>done</em></li>
+          <li class="done"><span class="node"></span><div><b>Key-frame extraction</b><small>Stance, impact and follow-through</small></div><em>done</em></li>
+          <li class="doing"><span class="node"></span><div><b>Pose analysis pipeline</b><small>MediaPipe angles and mistake scoring</small></div><em>building</em></li>
+          <li class="doing"><span class="node"></span><div><b>Mobile app</b><small>React Native (Expo) frontend</small></div><em>building</em></li>
+          <li class="todo"><span class="node"></span><div><b>Backend integration &amp; testing</b><small>FastAPI service, end-to-end flow</small></div><em>next</em></li>
+        </ol>
+      </article>
+
+      <div class="grid">
+        <article class="card reveal">
+          <div class="card-top"><span class="idx">01</span><span class="type">full-stack · MERN + AI</span></div>
+          <h3>Campus Notes</h3>
+          <p>A note-sharing platform where students upload PDFs and get AI-generated summaries, quizzes and answers to their questions using the Gemini API. Secured with JWT authentication.</p>
+          <div class="tags"><span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span><span>Gemini API</span></div>
+          <a class="link" href="https://github.com/Tayyaba-hub-code/Campus-Notes" target="_blank" rel="noopener">View repository <i>→</i></a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="idx">02</span><span class="type">machine learning · healthcare</span></div>
+          <h3>DiagnoCare</h3>
+          <p>Predicts likely diseases from symptoms using TF-IDF with Random Forest and Gradient Boosting, reads medical reports with OCR, and helps users find nearby hospitals.</p>
+          <div class="tags"><span>Flask</span><span>PostgreSQL</span><span>Scikit-Learn</span><span>NLP</span><span>OCR</span></div>
+          <span class="link pending">Repository link to be added</span>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="idx">03</span><span class="type">deep learning · vision</span></div>
+          <h3>Digit Recognition</h3>
+          <p>A neural network that classifies handwritten digits, covering data preprocessing, model training and evaluation.</p>
+          <div class="tags"><span>TensorFlow</span><span>Keras</span><span>Python</span></div>
+          <a class="link" href="https://tayyaba-hub-code.github.io/AI-DIGIT-RECOGNITION/" target="_blank" rel="noopener noreferrer">View live project <i>→</i></a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="idx">04</span><span class="type">generative AI</span></div>
+          <h3>AI Chatbot</h3>
+          <p>A conversational assistant built on a large language model API, with a clean and responsive chat interface.</p>
+          <div class="tags"><span>Gemini API</span><span>JavaScript</span></div>
+          <a class="link" href="https://github.com/Tayyaba-hub-code/Chatbot" target="_blank" rel="noopener">View repository <i>→</i></a>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-top"><span class="idx">05</span><span class="type">frontend · UI</span></div>
+          <h3>Pinterest Gallery</h3>
+          <p>A Pinterest-style image gallery with a responsive masonry layout that arranges images of different heights into neat columns.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Responsive</span></div>
+          <a class="link" href="https://tayyaba-hub-code.github.io/Image-Gallery/" target="_blank" rel="noopener noreferrer">View live project <i>→</i></a>
+        </article>
+
+        <a class="card more reveal" href="https://github.com/Tayyaba-hub-code" target="_blank" rel="noopener">
+          <div class="card-top"><span class="idx">+</span><span class="type">github</span></div>
+          <h3>More on GitHub</h3>
+          <p>Smaller experiments, coursework and work in progress live on my GitHub profile.</p>
+          <span class="link">Browse all repositories <i>→</i></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section class="sec" id="experience">
+    <div class="wrap">
+      <header class="sec-head reveal"><span class="num">03</span><h2>Education &amp; leadership</h2></header>
+      <ol class="timeline">
+        <li class="now reveal">
+          <span class="when">Present</span>
+          <div><h3>Head of Executive <span class="badge live">Current</span></h3><div class="org">Welfare Society, University of Central Punjab</div><p>Lead the society's executive team, coordinating welfare drives, campaigns and events across departments.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="when">Previous role</span>
+          <div><h3>Director of Creatives</h3><div class="org">Welfare Society, University of Central Punjab</div><p>Led the visual identity and creative content for the society's campaigns, events and social media.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="when">7th semester</span>
+          <div><h3>BS Computer Science</h3><div class="org">University of Central Punjab, Lahore</div><p>CGPA 3.37. Coursework includes Artificial Intelligence, Machine Learning, Compiler Construction and Statistics.</p></div>
+        </li>
+        <li class="reveal">
+          <span class="when">Completed</span>
+          <div><h3>Full-Stack JavaScript Certification</h3><div class="org">NAVTTAC</div><p>Hands-on training in building complete web applications with JavaScript across the frontend, backend and database.</p></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section class="sec" id="skills">
+    <div class="wrap">
+      <header class="sec-head reveal"><span class="num">04</span><h2>Toolkit</h2></header>
+      <div class="skills">
+        <div class="skill reveal"><h3><span>01</span>Frontend</h3><ul><li>React</li><li>React Native</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li></ul></div>
+        <div class="skill reveal"><h3><span>02</span>Backend</h3><ul><li>Node.js</li><li>Express</li><li>FastAPI</li><li>Flask</li><li>REST APIs</li><li>JWT Auth</li></ul></div>
+        <div class="skill reveal"><h3><span>03</span>Databases &amp; Cloud</h3><ul><li>MongoDB Atlas</li><li>PostgreSQL</li><li>Cloudinary</li></ul></div>
+        <div class="skill reveal"><h3><span>04</span>AI / ML</h3><ul><li>Python</li><li>TensorFlow</li><li>Keras</li><li>Scikit-Learn</li><li>YOLOv8</li><li>MediaPipe</li><li>Gemini API</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <header class="sec-head reveal"><span class="num">05</span><h2>Let's work together</h2></header>
+      <div class="contact">
+        <div class="contact-info reveal">
+          <p class="big">I'm looking for internships and graduate opportunities in full-stack and AI development.</p>
+          <div class="channels">
+            <div class="ch"><div><span class="k">Email</span><span class="v" id="email">tayyabarehmat19@gmail.com</span></div><button class="copy" id="copy-email" type="button">Copy</button></div>
+            <div class="ch"><div><span class="k">LinkedIn</span><a class="v" href="https://www.linkedin.com/in/tayyaba-rehmat-59113832b" target="_blank" rel="noopener">linkedin.com/in/tayyaba-rehmat-59113832b</a></div></div>
+            <div class="ch"><div><span class="k">GitHub</span><a class="v" href="https://github.com/Tayyaba-hub-code" target="_blank" rel="noopener">github.com/Tayyaba-hub-code</a></div></div>
+          </div>
+          <a class="btn primary" id="resume-btn" href="Tayyaba-Rehmat-Resume.pdf" download><span aria-hidden="true">↓</span> Download resume (PDF)</a>
+        </div>
+
+        <div class="term reveal" id="term" role="region" aria-label="Interactive terminal. Type help for commands.">
+          <div class="term-bar"><i></i><i></i><i></i><span>tayyaba@portfolio: ~</span></div>
+          <div class="term-body" id="term-out" role="log" aria-live="polite"></div>
+          <form class="term-in" id="term-form" autocomplete="off">
+            <label for="term-input"><span class="g">tayyaba</span><span class="d">@</span><span class="b">portfolio</span><span class="d">:~$</span></label>
+            <input id="term-input" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Terminal command">
+          </form>
+          <div class="term-hint">Try <button type="button" data-cmd="help">help</button> <button type="button" data-cmd="projects">projects</button> <button type="button" data-cmd="skills">skills</button> <button type="button" data-cmd="contact">contact</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Tayyaba Rehmat · Lahore, Pakistan</span><span><code>&lt;/&gt;</code> hand-built with HTML, CSS &amp; JavaScript</span></div>
+</footer>
+
+<!-- Command palette -->
+<div class="pal" id="palette" role="dialog" aria-modal="true" aria-label="Command menu" hidden>
+  <div class="pal-box">
+    <input id="pal-input" type="text" placeholder="Jump to a section or run a command…" aria-label="Search commands" autocomplete="off" spellcheck="false">
+    <ul id="pal-list" role="listbox"></ul>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> select</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="main.js" defer></script>
+</body>
+</html>
